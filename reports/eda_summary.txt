@@ -1,0 +1,22 @@
+
+GEOLAND - EDA SUMMARY
+
+Total records: 1000
+
+Total columns before feature engineering: 10
+
+Missing values: 0
+
+Duplicate rows: 0
+
+Duplicate parcel IDs: 0
+
+Normal records: 948
+
+Suspicious records: 52
+
+Suspicious percentage:
+5.20%
+
+Average area mismatch:
+4.90%

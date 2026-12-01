@@ -1,0 +1,6 @@
+field,document_value,database_value,status,explanation
+Parcel ID,PARCEL_0001,PARCEL_0001,MATCH,Parcel ID found in the land-record dataset.
+Survey number,SURVEY_1001,SURVEY_960,MISMATCH,Survey numbers differ after normalization.
+Land area,1500.0,2274.51,MISMATCH,Area difference is 774.51 sqm.
+Owner name,Sample Test Owner,Not stored in current dataset,NOT_VERIFIABLE,"The current dataset contains owner_id, not owner_name. An authorized owner reference is required."
+Registration number,REG20261001,Not stored in current dataset,NOT_VERIFIABLE,Registration number is not available in the current reference data.

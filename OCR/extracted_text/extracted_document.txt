@@ -1,0 +1,19 @@
+LAND REGISTRATION RECORD
+
+SAMPLE DOCUMENT - FOR GEOLAND TESTING ONLY
+
+Registration Number: REG20261001
+
+Owner Name: Sample Test Owner
+
+Survey Number: SURVEY_1001
+
+Village Name: Pune Sample Village
+
+Land Area: 1500.00 square metres
+
+Registration Date: 19 November 2026
+
+Parcel ID: PARCEL_0001
+
+Document Type: Land Ownership Record

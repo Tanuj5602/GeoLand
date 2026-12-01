@@ -1,0 +1,59 @@
+
+# Python environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.bak
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Databases - do not publish local account databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Backups
+backups/
+**/BACKUP FILES/
+
+# Node dependencies
+node_modules/
+blockchain/node_modules/
+
+# Hardhat generated cache and deployment state
+blockchain/cache/
+blockchain/ignition/deployments/
+
+# Generated compiler information
+blockchain/artifacts/build-info/
+
+# Temporary files
+*.tmp
+*.temp
+
+
+# Python virtual environments
+venv/
+.venv/
+
+# Local user database (if this is the account database)
+geoland_users

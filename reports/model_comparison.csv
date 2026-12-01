@@ -1,0 +1,4 @@
+Model,Mean CV Average Precision
+Logistic Regression,0.3885794344310262
+Decision Tree,0.16323532948532948
+Random Forest,0.3442323275920612
